@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# large source PDFs (generated WebPs in /public/collection are committed)
+/source/*.pdf
